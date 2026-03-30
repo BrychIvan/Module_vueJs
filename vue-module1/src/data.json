@@ -1,0 +1,23 @@
+{
+  "artists": [
+    { "id": 1, "name": "Linkin Park" },
+    { "id": 2, "name": "Imagine Dragons" },
+    { "id": 3, "name": "Coldplay" }
+  ],
+  "songs": [
+    { "id": 1, "title": "Numb", "artistId": 1 },
+    { "id": 2, "title": "In the End", "artistId": 1 },
+    { "id": 3, "title": "Believer", "artistId": 2 },
+    { "id": 4, "title": "Radioactive", "artistId": 2 },
+    { "id": 5, "title": "Yellow", "artistId": 3 },
+    { "id": 6, "title": "Paradise", "artistId": 3 }
+  ],
+  "albums": [
+    { "id": 1, "title": "Meteora", "songIds": [1] },
+    { "id": 2, "title": "Hybrid Theory", "songIds": [2] },
+    { "id": 3, "title": "Evolve", "songIds": [3, 4] },
+    { "id": 4, "title": "Night Visions", "songIds": [4] },
+    { "id": 5, "title": "Parachutes", "songIds": [5] },
+    { "id": 6, "title": "Mylo Xyloto", "songIds": [6] }
+  ]
+}
